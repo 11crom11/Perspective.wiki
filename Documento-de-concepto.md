@@ -1,12 +1,25 @@
 # PERSPECTIVE
 ## Cuestión de perspectiva
 
-### GRUPO 05
-### INTEGRANTES
-* [Iván Aguilera Calle](https://github.com/ivanClass)
+## Documento de concepto del proyecto
+
+<img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/logo_ucm.jpg" width="300" height="300" /> <img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/logo_fdi.jpg" width="300" height="300" /> 
+
+### Participantes
+* [Iván Aguilera Calle](https://github.com/ivanClass) 
 * [Daniel García Moreno](https://github.com/11crom11)
-* Fernando Viñas Martins
-* David Llop Vila
+* [David Llop Vila](https://github.com/llopv)
+* [Fernando Viñas Martins](https://github.com/fervinas)
+
+Grupo 05
+
+Máster en Ingeniería Informática - UCM - FDI
+ 
+Tecnologías Multimedia e Interacción
+
+2017 - 2018
+
+Documento elaborado de manera colaborativo por todos los miembros del proyecto
 
 ### MOTIVACIÓN
 Este proyecto plantea como iniciativa el desarrollo de una aplicación multimedia que permita la corrección dinámica de la perspectiva de las imágenes captadas por una webcam. Como núcleo medular se busca conseguir la corrección de la perspectiva de una imagen.
@@ -28,17 +41,12 @@ El elemento de perspectiva es utilizado para hacer referencia a la dimensión de
 
 La transformación o distorsión de la perspectiva de una imagen es  la transformación propiamente dicha de un objeto y el área que lo rodea. Esto provoca que el aspecto del conjunto sea distinto respecto a cómo se vería presentado una longitud focal normal [6]. Por lo tanto, juega un papel muy importante el ángulo de visión. Con este proyecto se quiere jugar con el ángulo de visión simulando que una fotografía ha sido, por ejemplo, tomada desde otro punto de vista, como se visualiza en el siguiente ejemplo.
 
-A continuación podemos observar cómo transformamos la perspectiva de una fotografía de la facultad para poder ver las letras de frente. De la misma manera vemos como otras zonas de la foto quedan deformadas, como es el caso de las ventanas.
+A continuación podemos observar cómo transformamos la perspectiva de una fotografía de la facultad para poder ver las letras de frente. De la misma manera vemos como otras zonas de la foto quedan deformadas, como es el caso de las ventanas.
 
+<img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/1_imagen_original.jpg" width="450" height="350" /> 
+<img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/2_seleccion_area.jpg" width="450" height="350" /> 
 
-**Imagen Original**
-![Imagen original](https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/fdi.png)
-
-**Parte de frente seleccionada**
-![Parte de frente seleccionada](https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/pasted%20image%200.png)
-
-**Perspectiva transformada**
-![Perspectiva transformada](https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/fdi-t.png)
+<img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/3_result_final.png" width="450" height="350" /> 
 
 Nuestra aplicación captará vídeo a partir de una webcam o de una cámara de teléfono móvil y mostrará las imágenes en la interfaz. El usuario podrá seleccionar cuatro puntos de esa imágen y el programa reajustará la perspectiva de la imágen para que esta se visualice desde esa perspectiva.
 
