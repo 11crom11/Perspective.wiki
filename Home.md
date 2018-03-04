@@ -45,7 +45,7 @@ A continuación podemos observar cómo transformamos la perspectiva de una fotog
 <img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/1_imagen_original.jpg" width="350" height="250" /> 
 <img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/2_seleccion_area.jpg" width="350" height="250" /> 
 
-<img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/3_result_final.png" width="600" height="400" /> 
+<img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/3_result_final.png" width="350" height="250" /> 
 
 
 Nuestra aplicación captará vídeo a partir de una webcam o de una cámara de teléfono móvil y mostrará las imágenes en la interfaz. El usuario podrá seleccionar cuatro puntos de esa imágen y el programa reajustará la perspectiva de la imágen para que esta se visualice desde esa perspectiva.
