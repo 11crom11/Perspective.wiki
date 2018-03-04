@@ -38,8 +38,13 @@ La aplicación a desarrollar contará con una funcionalidad básica de transform
 # Referencias
 
 1. P. N. Klein, Coding the Matrix: Linear Algebra through Applications to Computer Science, 1 edition. Newton, Mass.: Newtonian Press, 2013.
+
 1. “Perspective Transforms in JavaScript.” [Online]. Available: [here](https://www.uncorkedstudios.com/blog/perspective-transforms-in-javascript/). [Accessed: 28-Feb-2018].
+
 1. “Perspective Transformation.” [Online]. Available: [here](https://bl.ocks.org/mbostock/10571478). [Accessed: 28-Feb-2018].
+
 1. Cámaras de trafico: [https://www.researchgate.net/figure/Figura-2-Ajuste-de-transformacion-de-perspectiva-y-obtencion-de-coordenadas-cartesianas-s_fig1_305755376](https://www.researchgate.net/figure/Figura-2-Ajuste-de-transformacion-de-perspectiva-y-obtencion-de-coordenadas-cartesianas-s_fig1_305755376)
+
 1. Conteo de tráfico de vehículos en intersecciones: [http://utc.ices.cmu.edu/utc/tier-one-reports/Taylor_TSETFinalReport.pdf](http://utc.ices.cmu.edu/utc/tier-one-reports/Taylor_TSETFinalReport.pdf)
+
 1. Distorsión de la perspectiva:[ https://es.wikipedia.org/wiki/Distorsi%C3%B3n_de_la_perspectiva]( https://es.wikipedia.org/wiki/Distorsi%C3%B3n_de_la_perspectiva)
