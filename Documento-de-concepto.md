@@ -32,13 +32,13 @@ A continuación podemos observar cómo transformamos la perspectiva de una fotog
 
 
 **Imagen Original**
-![Imagen original](https://github.com/ivanClass/tmi_prueba_01/blob/master/fdi.png)
+![Imagen original](https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/fdi.png)
 
 **Parte de frente seleccionada**
-![Parte de frente seleccionada](https://github.com/ivanClass/tmi_prueba_01/blob/master/pasted%20image%200.png)
+![Parte de frente seleccionada](https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/pasted%20image%200.png)
 
 **Perspectiva transformada**
-![Perspectiva transformada](https://github.com/ivanClass/tmi_prueba_01/blob/master/fdi-t.png)
+![Perspectiva transformada](https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/fdi-t.png)
 
 Nuestra aplicación captará vídeo a partir de una webcam o de una cámara de teléfono móvil y mostrará las imágenes en la interfaz. El usuario podrá seleccionar cuatro puntos de esa imágen y el programa reajustará la perspectiva de la imágen para que esta se visualice desde esa perspectiva.
 
