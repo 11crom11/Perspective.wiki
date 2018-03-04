@@ -14,8 +14,12 @@
 Grupo 05
 
 Máster en Ingeniería Informática - UCM - FDI
+ 
 Tecnologías Multimedia e Interacción
+
 2017 - 2018
+
+Documento elaborado de manera colaborativo por todos los miembros del proyecto
 
 ### MOTIVACIÓN
 
