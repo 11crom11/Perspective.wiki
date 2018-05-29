@@ -20,7 +20,7 @@ El proyecto, con nombre “Perspective” ha sido desarrollado de manera colabor
 
 Documento elaborado de manera colaborativo por todos los miembros del proyecto
 
-### MOTIVACIÓN
+### Motivación
 Este proyecto plantea como iniciativa el desarrollo de una aplicación multimedia que permita la corrección dinámica de la perspectiva de las imágenes captadas por una webcam. Como núcleo medular se busca conseguir la corrección de la perspectiva de una imagen.
 
 El proyecto otorgará la posibilidad a los usuarios de interactuar con la perspectiva de un vídeo, buscando tanto aprender como dejar reflejado aquello se puede conseguir al hacer un empleo combinado de una serie de diversos conocimientos matemáticos  y tecnológicos.
@@ -47,22 +47,24 @@ A continuación podemos observar cómo transformamos la perspectiva de una fotog
 
 <img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/3_result_final.png" width="450" height="350" /> 
 
-Nuestra aplicación captará vídeo a partir de una webcam o de una cámara de teléfono móvil y mostrará las imágenes en la interfaz. El usuario podrá seleccionar cuatro puntos de esa imágen y el programa reajustará la perspectiva de la imágen para que esta se visualice desde esa perspectiva.
+Nuestra aplicación captará vídeo a partir de una webcam o de una cámara de teléfono móvil y mostrará las imágenes en la interfaz. El usuario podrá seleccionar cuatro puntos de esa imágen y el programa reajustará la perspectiva de la imágen para que esta se visualice desde esa perspectiva. Otras funcionalidades paralelas es la de poder invertir una imagen o poder realizar un efecto “espejo” de la misma.
 
-### TECNOLOGÍA
+### Perspective en funcionamiento
 
-La aplicación se va a desarrollar fundamentalmente con tecnologías web. Para recoger el flujo de vídeo de la webcam vamos a utilizar el estándar WebRTC, y para aplicar la transformación de la perspectiva vamos a utilizar una transformación CSS matrix3d tal y como se hace en [2] y [3]. Eso nos garantiza más fluidez en la interacción, ya que estaremos utilizando la tarjeta gráfica para realizar los cálculos para la transformación de las imágenes.
+#### SUBapartado
 
-### HITOS
+### Tecnologías - Librearías de terceros
 
-La aplicación a desarrollar contará con una funcionalidad básica de transformación de la perspectiva, donde a partir de una selección de puntos sobre una imagen (sobre una interfaz web) el resultado final simula haber tomado la imagen de frente. El objetivo del proyecto es ir más allá añadiendo funcionalidad de manera incremental. Puesto que otros resultados requieren de una investigación, se propone la realización de un proyecto de funcionalidad incremental. A partir de un resultado obtenido, se procederá al desarrollo de una aplicación a partir de la ya desarrollada con un resultado más específico o complejo de realizar. Se pretende comenzar por el tratamiento de imágenes estáticas hasta conseguir tratar flujos de imágenes intentando conseguir, por ejemplo, poder corregir la perspectiva de una persona sujetando un folio,y que el folio, siempre se vea correctamente, entre otras propuestas.
+### Conceptos matemáticos empleados
 
+### Organización del trabajo
 
-### REFERENCIAS
+### Problemas enfrentados
 
-* [1]	P. N. Klein, Coding the Matrix: Linear Algebra through Applications to Computer Science, 1 edition. Newton, Mass.: Newtonian Press, 2013.
-* [2]	“Perspective Transforms in JavaScript.” [Online]. Available: https://www.uncorkedstudios.com/blog/perspective-transforms-in-javascript/. [Accessed: 28-Feb-2018].
-* [3]	“Perspective Transformation.” [Online]. Available: https://bl.ocks.org/mbostock/10571478. [Accessed: 28-Feb-2018].
-* [4]	 Cámaras de trafico: https://www.researchgate.net/figure/Figura-2-Ajuste-de-transformacion-de-perspectiva-y-obtencion-de-coordenadas-cartesianas-s_fig1_305755376
-* [5] 	Conteo de tráfico de vehículos en intersecciones: http://utc.ices.cmu.edu/utc/tier-one-reports/Taylor_TSETFinalReport.pdf
-* [6]	Distorsión de la perspectiva: https://es.wikipedia.org/wiki/Distorsi%C3%B3n_de_la_perspectiva
+### Trabajo realizado
+
+### Trabajo no realizado
+
+### Conocimientos adquiridos. Conclusiones
+
+### Bibliografía
