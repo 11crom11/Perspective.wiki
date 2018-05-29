@@ -67,21 +67,87 @@ Nuestra aplicación captará vídeo a partir de una webcam o de una cámara de t
 
 ### 7. Organización del trabajo
 
+En cuanto a la organización del trabajo, éste se ha dividido en diversos módulos separados que han tratado de trabajar paralelamente en un principio. En concreto, dichos módulos fueron:
+
+* Módulo de diseño visual de la aplicación
+* Módulo de aspectos matemáticos de la aplicación
+* Módulo de aspectos funcionales de la aplicación
+
+El primer módulo fue asignado a Iván Aguilera y a Fernando Viñas, los cuales se centraron en el diseño de la página con la interactúa el usuario, tanto en los aspectos de colocación de los elementos, las decisiones de aspecto estético, así como el desarrollo del tutorial dinámico del sistema. Por tanto, se centralizó en la medida de lo posible aquello que implicase el uso de React.
+
+El segundo módulo fue asignado a David Llop, encargado de conseguir trasladar los conocimientos de transformaciones matemáticas que ya teníamos desarrollados en el punto de partida del proyecto para la transformación de imágenes y elementos estáticos a su aplicación sobre elementos dinámicos. Este punto en principio es el más transversal, aunque pudo funcionar sin causar muchos problemas de forma independiente.
+
+El tercer módulo fue asignado a Daniel García, encargado de implementar las esquinas que permitieran obtener las coordenadas de la fuente de vídeo original para su posterior recogida y transformación de lo recogido en el vídeo, así como los aspectos de feedback al usuario en torno al área que tales esquinas recoge. En este punto se centralizó todo lo relativo a Konva.
+
+Sin embargo, debido a que en ciertos puntos han existido un gran número de interdependencias, como en el diseño de la interfaz y los aspectos funcionales de la aplicación, tal separación ha sufrido de resistencias que han lastrado un desarrollo rápido del proyecto, como en el caso de integrar en React los aspectos funcionales de la aplicación desarrollados con Konva.
+
 ### 8. Problemas enfrentados
+
+Durante su desarrollo, como en todo proyecto, nos hemos enfrentado a las más diversas asperezas en aras de conseguir nuestros objetivos. Entre ellas, podemos citar algunos problemas sufridos por nuestro grupo en los párrafos que siguen a continuación.
 
 #### 8.1 Bugs de refresco en algunos servidores
 
+Nos hemos percatado de que quizá al haber utilizado la tecnología React o al haber empleado la transformación de la imagen mediante la transformación 3D de CSS, algunos navegadores, bajo ciertas condiciones de inactividad de elementos visuales, dan problemas a la hora de refrescar los elementos del entorno visual. Concretamente, lo que sucede es que nuestro sistema congela la cuadrícula de emisión de vídeo con la perspectiva transformada. El modo en que React funciona nos da pie a sospechar en cuál puede ser la causa de que esto ocurra, pero también contamos con que ciertas incompatibilidades CSS sean las responsables.
+
+Comencemos por nuestras sospechas con React. Debido a que React emplea un sistema de actualización del DOM real a través del DOM virtual, sólo actualizándose el primero cuando el DOM virtual sufre una transformación sustancial, y a la inactividad que este percibe al tener que refrescar la forma de la caja de vídeo sin más, creemos que el DOM virtual no notifica correctamente al DOM real cuándo debería actualizarse. Aquí es donde entran nuestras sospechas acerca de un posible conflicto con la matriz de transformación 3D de CSS, pues puede estorbar en esa retransformación. Pudimos comprobar que el efecto de la inactividad sucedía simplemente poniendo un console.log(“...”) en el código de CameraCapture, funcionando correctamente cuando el sistema mostraba en el inspector del navegador el mensaje logueado de forma indefinida. También pudimos percatarnos de que, dependiendo del navegador usado, el bug se presenta o no, por lo que, si bien es una dificultad enfrentada y un problema conocido, no lo consideramos de nuestra de responsabilidad si no limitación del sistema.
+
 #### 8.2 Integración de la SideBar
+
+En un comienzo habíamos planteado incorporar en nuestro entorno gráfico una barra lateral al estilo de las diseñadas mediante material design, que incorporara información periférica de nuestro proyecto: links sobre documentación, acceso al repositorio git del proyecto, acceso a la página git de sus autores...
+
+Planteamos que el uso de Material Design Boostrap mediante un componente propio sería interesante, pero descubrimos que era de pago en algunas funcionalidades. En concreto, una de las que queríamos, las SideBar de MDB, estaba vetada en la versión gratuita y no teníamos la intención de pagar para poder acceder a ella. Debido a ello nos hemos dedicado a buscar una versión que fuese en primer lugar gratuita y en segundo lugar, a poder ser, libre.
+
+Como alternativas planteamos emplear en primer lugar una SideBar encontrada por internet y cuyo código era de uso libre, pero se desechó rápidamente la idea debido a su complejidad. En segundo lugar, se planteó Material-UI, una librería React bastante interesante que nos permitía conseguir introducir en nuestro código componentes React que fueran directamente los elementos visuales que queríamos, y contaba en concreto con una SideBar diseñada bajo los parámetros de material design. Sin embargo, a causa de un problema de referencias más tozudo de lo normal planteamos desechar la idea inmediatamente.
+
+En lugar de emplear la SideBar para las cuestiones que hemos citado anteriormente, hemos planteado incorporarlas en la NavBar de nuestro entorno. Quizá sea menos impresionante, pero hemos planteado que es mejor tender a lo más simple en aras de ser más efectivos.
 
 #### 8.3 Problemas con el sistema de guía al usuario
 
+En primer lugar, habíamos planteado desarrollar un sistema de guía al usuario mediante avisos y feedback textual hecho por nosotros, mediante una caja de comentarios bajo los patrones estéticos de Material Design que nos permitiera emitir mensajes al usuario mientras interactúa con el sistema diseñado por nosotros a modo de tutorial. Habíamos dejar dicha caja de mensajes en la parte de abajo de la pantalla, e íbamos a emplear un array que nos permitiera modificar el mensaje en función de lo que quisiéramos mostrar.
+
+Sin embargo, nos encontramos con que React, a la hora de generar un flujo de actividad controlado temporalmente mediante la función timeInterval(), no se lleva del todo bien con los eventos por defecto de Javascript. Si dejabamos su ejecución funcionando de un modo natural siempre mostraba el último mensaje setteado tras una secuencia correctamente correlada, aún poniendo mucho tiempo de intervalo. Esto ocurría incluso articulando correctamente la relación jerárquica de componentes para enlazar estados y propiedades entre ellos. Sospechamos que se debe a que ReactJS básicamente ignora estos callbacks, porque posiblemente tras la compilación según sus reglas tiene otro flujo de funcionamiento completamente distinto al que tiene Javascript.
+
+Para superar este problema decidimos incorporar una nueva librería sugerida por uno de nuestros profesores, llamada Joydrive la cual nos permitió generar un tour guiado por la aplicación para poder explicar al usuario el funcionamiento de nuestro sistema de transformación de imagen. Su uso es muy sencillo, la integración con ReactJS es completamente natural y de hecho genera un acabado muy espectacular. En contrapartida, se pierde un aspecto del espíritu del primer acercamiento, que el sistema integrase el flujo guiado con el uso que hace de él el usuario. Por ejemplo, que una notificación le inste al usuario que mueva un punto del panel de recepción de vídeo de la cámara y espere a que el usuario efectivamente coja y arrastre algún punto. Joydrive permite dirigir la atención del usuario con marcadores rojos parpadeantes, lo que es muy interesante, pero no permite incorporar una interacción entre sus tours y la actividad del usuario, que era lo que buscábamos en un primer momento. Sin embargo, el tour en sí nos parece igualmente muy útil.
+
 #### 8.4 Konva. Integración de Konva en React
+
+El desarrollo del proyecto se dividió, como se ha comentado en apartados anteriores, en tres partes diferenciadas. Por un lado, estaba el desarrollo web utilizando la tecnología React. Por otro lado estaba el desarrollo de la parte matemática encargada de realizar las transformaciones necesarias para poder transformar la perspectiva de una imagen y por último estaba el desarrollo de la gestión de las coordenadas de los puntos selectores que el usuario utiliza para poder seleccionar el área de la imagen sobre la que se quiere realizar la transformación. Este último punto se realizó por separado de la parte del desarrollo web, de tal manera que el desarrollo web se realizó desde el principio utilizando React y el desarrollo de la gestión de los punto selectores se realizó en Javascript puro utilizando XAMPP para poder realizar las pruebas pertinentes. Tras estudiar los ejemplos que aparecen en la página de documentación de React, se consiguió dibujar cuatro puntos unidos por líneas. El primer problema fue conseguir que las líneas se movieran al mismo tiempo y hacia el mismo lugar que los puntos selectores. El problema residía en que el manejador de eventos que se ocupa del movimiento de los puntos ocupaba al navegador, por lo que al añadir otro manejador de eventos para poder mover las líneas se observaba que no se producía ningún efecto visual. Para solucionar este problema, se utilizó una librería Javascript que implementa Threads. Por lo tanto, la solución tomada fue crear un thread que se encargara de manejar el evento del movimiento de las líneas.
+
+Una vez finalizado el desarrollo de la gestión de los puntos selectores se llegó a un nuevo problema, la integración de archivo Javascript que gestiona la selección de puntos con la web desarrollada con React. Ni Konva.js ni la librería ConcurentThread.js eran compatibles con React. Ante esta problemática se investigó la forma de solucionar este problema y se observó que React dispone de un framework similar a Konva, llamado React-Konva, cuya funcionalidad es semejante a Konva, con la única salvedad de que React-Konva está adaptado al propio React.
+
 
 ### 9. Trabajo realizado
 
+Del plan trazado originalmente, hemos conseguido alcanzar una serie de objetivos de los que nos hemos propuesto, detallados a continuación:
+
+* Hemos desarrollado una página web como front-end de nuestra aplicación de estilo minimalista: un aspecto clave de las aplicaciones modernas es que, en primer lugar, tengan un diseño elegante, y en segundo lugar,  no tengan la apariencia un farragoso panel de control de un avión. Es decir, que sea bello estéticamente y a la vez aúne aspectos que lo hagan usable. Nuestra web tiene el menor número de elementos posibles para hacer la interacción del usuario lo más sencilla posible, sólo moviendo los cuatro puntos en el panel central. El menú superior además es compacto, y no molesta en la interacción principal del usuario con la aplicación.
+
+* Hemos conseguido recoger el vídeo de la webcam para su posterior transformación: un aspecto principal para nuestro proyecto en aras de poder transformar dicha fuente de vídeo. Este aspectos básicamente se ha realizado mediante las funcionalidades que nos ofrecen los navegadores modernos en cuanto a captación de la cámara como fuente de vídeo.
+Hemos conseguido transformar la perspectiva de una imagen, y lo que es más importante, hemos conseguido transformar la perspectiva de un vídeo de forma dinámica: es el aspecto nuclear de nuestro sistema. Mediante operaciones matriciales y las transformaciones con matrices 3D de CSS hemos podido conseguir la transformación de la perspectiva del vídeo que queríamos.
+
+* Hemos conseguido implementar un tutorial de uso: nuestro sistema es capaz de guiar al usuario por la aplicación para que sepa cómo usarla en una serie de sencillos pasos. Ha sido implementada mediante Joyride, y si bien no permite interactuar con el entorno durante el tutorial, nos sigue siendo útil para mostrar al usuario la aplicación.
+Hemos finalizado las diversas secciones de la página web: que dan información periférica del proyecto mediante un selector de diversas páginas, como documentación, contactos del grupo desarrollador, acceso al repositorio Git, etc
+
 ### 10. Trabajo no realizado
 
+Por contra, hay otros aspectos que no hemos podido realizar. Fueron elementos planteados en el alcance inicial del proyecto como objetivos lejanos y opcionales, por lo que en el fondo no suponen problemas. En principio:
+
+* No hemos realizado el análisis del vídeo para la detección de puntos de color un específico evitando el uso de puntos selectores sobre la interfaz: se pensó en primera instancia que sería interesante que el usuario no tuviera que seleccionar cuatro puntos en la propia imagen mediante el ratón, si no que pudiera establecer en el espacio real sobre el que quiere realizar la corrección de la perspectiva cuatro puntos con cuatro objetos reales de un color específico (por ejemplo, rojo) y que Perspective por sí misma, mediante el análisis de la fuente de vídeo capturada, pudiera detectar los cuatro puntos en el espacio real y además hemos pretendido que se realizara de forma automática la transformación del modo en que nosotros lo hemos hecho hasta el momento, pero por falta de tiempo no pudo desarrollarse.
+
+* No hemos realizado la transformación de la perspectiva de la imagen mediante captura de movimientos con un giroscopio o algún artefacto similar: se pensó a su vez conseguir que el usuario pudiese conectar su teléfono móvil o un mando de la Wii al ordenador y que de alguna manera pudiese girar la perspectiva que había seleccionado mediante el movimiento capturado a través del dispositivo escogido, pero de nuevo, por falta de tiempo no pudo ni plantearse.
+
 ### 11. Conocimientos adquiridos. Conclusiones
+
+Habiendo llegado al final del curso, y por lo tanto, a la finalización de un proyecto que ha durado 3 meses podemos sacar en conjunto una serie de conclusiones.
+
+En primer lugar, hemos aprendido una nueva forma de crear aplicaciones web a partir de React. Su inicialización no fue sencilla, puesto que requiere de un tiempo de adaptación. Para ello, se ha utilizado cursos encontrados en la web para aprender las nociones básicas de React.
+
+En segundo lugar, hemos utilizado la herramienta GitHub de manera más profunda en relación con otros proyectos de otras asignaturas de la carrera/máster, donde su uso no era requerido. Hemos utilizado funcionalidades de GitHub que desconocíamos o que no utilizábamos, como las Issues para mostrar las tareas que se estaba desarrollando o los problemas a los que el proyecto se estaban enfrentado. También se ha hecho uso de las Wikis que proporciona GitHub para documentar el proyecto. Desde el documento de concepto del proyecto hasta la presente memoria, así como diferentes manuales de instalación o uso.
+
+Por otro lado, hemos vivido como los primeros objetivos que se proponen nada más comenzar el proyecto no siempre es posible cumplirlos, ya sea por falta de tiempo o por falta de formación. Este aspecto está relacionado con la necesidad de tener una buena organización temporal de las tareas a realizar.
+
+Por último, destacar que el desarrollo de este proyecto ha sido producido por el trabajo colaborativo de cuatro personas. Y como ocurre en mucho proyectos, esta tarea no resulta sencilla, puesto que hay cuadrar horarios, poner puestas en común, etc. De todos modos, como grupo no hemos tenido problemas reseñables, y el trabajo se ha realizado de manera fluida.
+
 
 ### 12. Bibliografía
 
