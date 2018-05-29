@@ -102,7 +102,7 @@ Las flechas indican al usuario a qué esquina pertenece cada punto. Cara círcul
 
 Almacenar las coordenadas de los puntos también resulta interesante para poder pintar líneas entre los puntos de tal manera que el usuario visualice de manera más sencilla el área sobre el que se va a realizar las transformaciones matemáticas, como se puede observar en la imagen de acontinuación.
 
-<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/lineas.png" width="150" height="150"/>
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/lineas.png" width="300" height="300"/>
 
 El uso de líneas, que resulta ser otro objeto de Konva, fue costoso. Como se explica en el apartado “Problemas enfrentados”, se requirió el uso de Threads en JavaScript a partir de una librería para poder mover a la par los puntos y las líneas.
 
