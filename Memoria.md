@@ -13,7 +13,7 @@
 | --- | --------------------------------------------|
 | 1.  | Introducción                                |
 | 2.  | Motivación                                  |
-| 3.  | Descripción                                 |
+| 3.  | [Descripción](https://github.com/11crom11/Perspective/wiki/Memoria#3-descripci%C3%B3n)                                 |
 | 4.  | Perpective en funcionamiento                |
 | 4.1 | Acceso a la aplicación                      |
 | 4.2 | Instalación                                 |
