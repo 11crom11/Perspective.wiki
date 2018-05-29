@@ -89,7 +89,45 @@ En el presente apartado se explica cómo podemos bajarnos el proyecto Perspectiv
 
 #### 4.3 Manual de uso
 
-¡¡¡Pendiente de documentar!!!
+En el siguiente apartado se detallará la forma de utilizar la aplicación web desarrollada para el proyecto.
+
+Una vez arrancado la aplicación web y accedido a su respectiva url, la primera imagen que obtenemos es la siguiente:
+
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/1.png" width="450" height="350" />
+
+En la anterior imagen podemos observar la pantalla principal de la aplicación web. El cuadrado de la izquierda muestra el vídeo que actualmente está la webcam capturando, y en el recuadro de la derecha se muestra la imagen transformada del área que el usuario ha seleccionado. Arriba tenemos la barra de navegación donde figuran las diferentes secciones de la aplicación web. En el lado izquierdo podemos observar un punto de color gris que nos indica el estado de la webcam. El color gris simboliza que la cámara está desactivada y debemos activarla. Para ello, debemos dar permiso desde el navegador y refrescar la página. Una vez activada la  webcam, el estado de la ventana principal sería el siguiente:
+
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/2.png" width="450" height="350" />
+
+Como se puede observar, el color del círculo superior izquierda ha pasado de un tono gris a un tono rojo y ahora, en el cuadrado de la izquierda se visualiza imagen.
+
+A partir de aquí, ya podemos obtener una imagen transformada en tiempo real desplazando los cuatro puntos colocados en las esquinas del cuadrado de la izquierda. Si por ejemplo, queremos cambiar la perspectiva del cuadro colocado en la pared de la imagen, a la izquierda del reloj, debemos colocar los puntos en las esquinas del cuadro, obteniendo el siguiente resultado:
+
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/3.png" width="450" height="350" />
+
+Ahora, en el cuadrado de la derecha observamos la imagen recuadrada transformada. Este procesamiento se realiza en tiempo real, de tal modo que si la webcam cambia de posición, los efectos serán distintos. El resultado de la transformación de perspectiva resulta interesante, pues la aplicación web simula que la webcam está en frente del cuadro, y no en un lateral, como sucede realmente.
+
+El usuario tiene a su disposición un tutorial interactivo, el cual se accede pulsando sobre el círculo rojo que se localiza entre los dos cuadrados principales.
+
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/2.png" width="450" height="350" />
+
+Al ser pulsado, nos aparecen diferentes mensajes colocados en ubicaciones donde se espera la interacción con el usuario.
+
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/4.png" width="450" height="350" />
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/5.png" width="450" height="350" />
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/6.png" width="450" height="350" />
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/7.png" width="450" height="350" />
+
+El tutorial está formado por 11 pasos cortos y sencillos de realizar. El mensaje se coloca en el lugar donde se espera la interacción del usuario.
+
+En la barra superior disponemos de un enlace al proyecto Git (icono de la derecha del todo), y diferente documentación acerca del proyecto (icono documentación).
+
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/8.png" width="450" height="350" />
+
+Si accedemos a una de las cuatro categorías pulsando sobre el nombre, se nos abrirá un pequeño texto con una explicación.
+
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/9.png" width="450" height="350" />
+
 
 ### 5. Tecnologías - Librearías de terceros
 
