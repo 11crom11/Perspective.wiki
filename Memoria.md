@@ -9,7 +9,7 @@
 
 ### 0. Índice
 
-|               Tabla de contenidos                 |
+|     |         Tabla de contenidos                 |
 | --- | --------------------------------------------|
 | 1.  | Introducción                                |
 | 2.  | Motivación                                  |
