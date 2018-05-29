@@ -84,3 +84,27 @@ Nuestra aplicación captará vídeo a partir de una webcam o de una cámara de t
 ### 11. Conocimientos adquiridos. Conclusiones
 
 ### 12. Bibliografía
+
+* https://konvajs.github.io/
+* https://github.com/lavrton/react-konva
+* https://nodejs.org/es/
+* https://material-ui.com/
+* https://reactjs.org/
+* https://www.npmjs.com/
+* https://github.com/ReactTraining/react-router
+* https://github.com/gilbarbara/react-joyride
+* https://reactstrap.github.io/
+* Curso de React  
+* https://www.codecademy.com/
+* Perspectiva para cámaras de tráfico
+* https://www.researchgate.net/figure/Figura-2-Ajuste-de-transformacion-de-perspectiva-y-obtencion-de-coordenadas-* cartesianas-s_fig1_305755376
+* Perspectiva para densidad de tráfico de cruce
+http://utc.ices.cmu.edu/utc/tier-one-reports/Taylor_TSETFinalReport.pdf
+* “Perspective Transformation.” [Online]. Available: 
+https://bl.ocks.org/mbostock/10571478. [Accessed: 28-Feb-2018].
+* P. N. Klein, Coding the Matrix: Linear Algebra through Applications to Computer Science, 1 edition. Newton, Mass.: Newtonian Press, 2013.
+* “Perspective Transforms in JavaScript.” [Online]. Available: 
+https://www.uncorkedstudios.com/blog/perspective-transforms-in-javascript/. [Accessed: 28-Feb-2018].
+* https://www.researchgate.net/figure/Figura-2-Ajuste-de-transformacion-de-perspectiva-y-obtencion-de-coordenadas-cartesianas-s_fig1_305755376
+* http://utc.ices.cmu.edu/utc/tier-one-reports/Taylor_TSETFinalReport.pdf
+* https://es.wikipedia.org/wiki/Distorsi%C3%B3n_de_la_perspectiva
