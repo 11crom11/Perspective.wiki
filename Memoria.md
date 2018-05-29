@@ -9,6 +9,9 @@
 
 {{Índice}}
 
+1. G
+2. F
+
 
 ### 1. Introducción
 A través de la redacción del presente documento, se pretende reflejar el trabajo realizado, la funcionalidad implementada, los problemas y otros puntos relevantes surgidos durante la elaboración del proyecto “Perspective”, el cual se encuentra enmarcado en la asignatura de Tecnologías Multimedia e Interacción (TMI), impartida durante el curso 2017/2018 en la Facultad de Informática de la Universidad Complutense de Madrid.
