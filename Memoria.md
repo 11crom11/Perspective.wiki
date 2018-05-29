@@ -53,17 +53,60 @@ Nuestra aplicación captará vídeo a partir de una webcam o de una cámara de t
 
 ### 4. Perspective en funcionamiento
 
+En el presente apartado se explica cómo podemos bajarnos el proyecto Perspective para realizar la instalación  y para poder acceder a la aplicación web que contiene la funcionalidad desarrollada.
+
 #### 4.1 Acceso a la aplicación
+
+¡¡¡Pendiente de documentar!!!
 
 #### 4.2 Instalación
 
+¡¡¡Pendiente de documentar!!!
+
 #### 4.3 Manual de uso
+
+¡¡¡Pendiente de documentar!!!
 
 ### 5. Tecnologías - Librearías de terceros
 
+En el siguiente apartado se nombrarán y profundizarán las diferentes tecnologías utilizadas para la realización de este proyecto, acompañadas de sus respectivas librerías correspondientes.
+
 #### 5.1 ReactJS
 
+ReactJS es una librería Javascript desarrollada por Facebook, especialmente enfocada al desarrollo de entornos interactivos para navegador.
+
+La premisa principal de ReactJS, más allá de la mejor estructuración del código y las posibilidades de intercomunicación entre elementos, reside en la problemática que suscita la ineficiencia de las modificaciones sobre el DOM. En la ejecución de código Javascript mundano, si se hace algún tipo de modificación minúscula en el DOM, obligatoriamente se tiene que actualizar por completo, suponiendo un coste perceptible a nivel computacional y de experiencia de usuario. Para poder evitar este efecto negativo de Javascript, ReactJS propone incorporar un DOM virtual compuesto de JSX. Los JSX son una especie de variables similares a etiquetas HTML, pero cuya sintaxis está plagada de aspectos Javascript siendo objetos de este último lenguaje. El DOM virtual a nivel estructural viene a ser similar al real, pero es más ligero, y si es modificado también se recompone entero, pero el efecto sobre el DOM real es diferente y su coste a nivel computacional es menor. En contraste con respecto al DOM virtual, del DOM real sólo es modificado el elemento HTML al elemento JSX que se ha modificado en el DOM virtual, manteniéndose los elementos HTML restantes sin refrescarse.
+
+Otra funcionalidad de interés de ReactJS es que se pueden estructurar los proyectos por componentes, que son básicamente clases Javascript que permiten generar JSX con el formato <NombreClase/> o <NombreClase></NombreClase>. Todos deben poseer un método render, que será el llamado para generar su JSX, y pueden contener otros componentes dentro de sí encadenando sus generaciones. Además, permite centralizar en un único punto del documento HTML, sobre el que se hace el renderizado final, el ámbito de la WebApp a desarrollar, por lo que permite una mayor limpieza y legibilidad del código.
+
+Además, los componentes tienen otra característica interesante. Los componentes permiten establecer un sistema de intercomunicación jerárquico, distintivo en ReactJS. En concreto, dicho sistema de intercomunicación se fundamenta en el uso de las propiedades y de los estados asociadas a los componentes React. Las propiedades son valores constantes que son preconfigurados de una forma parecida a como se configuran los atributos HTML, pero se pueden definir libremente. Puede servir para pasar valores constantes desde la clase padre a la hija, o incluso métodos que alteren o recojan el valor de las variables de estado de la clase padre. Por ello, son interesantes como modo de intercomunicación entre componentes descendente. Por otro lado, los estados son variables modificables asociadas a la componente que pueden ser alterados tanto por la clase propietaria de forma directa como por las clases hijas de forma indirecta mediante funciones de la clase padre configuradas propiedades mediante.
+
+Otro aspecto a tener en cuenta es que, a causa de la nutrida comunidad que rodea a la tecnología, ReactJS está repleta de recursos para poder facilitar la programación visual de las páginas haciendo uso de librerías y paquetes que habilitan al usuario a disponer de una amplia cantidad de clases React predefinidas para múltiples propósitos: implementaciones de Konva, integraciones de bootstrap o material design, guías tutoriales sencillas… lo que permite un desarrollo ágil y sencillo de páginas web.
+
+
 #### 5.2 Konva
+
+Konva es un framework basado en HTML5 Canvas JavaScript con el que se permite realizar animaciones en aplicaciones web. Permite dibujar objetos para que se visualicen en la pantalla y poder interactuar con ellos, ya que Konva da la posibilidad de agregar a estos objetos listener de eventos. A partir de esta funcionalidad que nos proporciona el framework hemos implementado un sistema de puntos interactivos con el usuario para poder seleccionar el área de la imagen en la que el usuario desea realizar la transformación de la perspectiva.
+
+Para empezar, hemos utilizado uno de los objetos que permite Konva, que s el objeto “Image”. Este objeto permite ser desplazado por un área. Además, permite recoger en cualquier momento las coordenadas de su ubicación, lo que posteriormente nos resulta de gran utilidad para las transformaciones de perspectiva.
+
+Konva ofrece multitud de formas ya definidas, para nuestro proyecto hemos decidido utilizar una imagen como la que se ve a continuación.
+
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/circulo1.png" width="150" height="150"/>
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/circulo2.png" width="150" height="150"/>
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/circulo3.png" width="150" height="150"/>
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/circulo4.png" width="150" height="150"/>
+
+
+Las flechas indican al usuario a qué esquina pertenece cada punto. Cara círculo es un objeto Image de Konva, y cada uno puede ser desplazado. Del mismo modo, cada círculo tiene sus coordenadas en la superficie donde se visualiza la imagen/vídeo. A partir de aquí, lo que realizamos es la recuperación de esas coordenadas para enviarselas a las funciones matemáticas encargadas de las transformaciones de la perspectiva.
+
+Almacenar las coordenadas de los puntos también resulta interesante para poder pintar líneas entre los puntos de tal manera que el usuario visualice de manera más sencilla el área sobre el que se va a realizar las transformaciones matemáticas, como se puede observar en la imagen de acontinuación.
+
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/lineas.png" width="150" height="150"/>
+
+El uso de líneas, que resulta ser otro objeto de Konva, fue costoso. Como se explica en el apartado “Problemas enfrentados”, se requirió el uso de Threads en JavaScript a partir de una librería para poder mover a la par los puntos y las líneas.
+
+En el momento de la integración de Konva con React se requirió el uso de React-Konva, un paquete disponible en React cuya forma es funcionar es similar a Konva para JavaScript con la salvedad que el código hay ajustarlo a la sintaxis de React.
 
 ### 6. Conceptos matemáticos empleados
 
