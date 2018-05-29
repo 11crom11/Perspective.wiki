@@ -3,23 +3,20 @@
 
 ## Documento Memoria del proyecto
 
+<img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/logo_ucm.jpg" width="300" height="300" /> <img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/logo_fdi.jpg" width="300" height="300" />
+
 {{Índice}}
 
-<img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/logo_ucm.jpg" width="300" height="300" /> <img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/logo_fdi.jpg" width="300" height="300" /> 
 
-### Participantes
+### Introducción
+A través de la redacción del presente documento, se pretende reflejar el trabajo realizado, la funcionalidad implementada, los problemas y otros puntos relevantes surgidos durante la elaboración del proyecto “Perspective”, el cual se encuentra enmarcado en la asignatura de Tecnologías Multimedia e Interacción (TMI), impartida durante el curso 2017/2018 en la Facultad de Informática de la Universidad Complutense de Madrid.
+
+El proyecto, con nombre “Perspective” ha sido desarrollado de manera colaborativa y apoyándose en herramientas de control de versiones, como GitHub, por el Grupo 05 del máster en Ingeniería Informática, formado por:
+
 * [Iván Aguilera Calle](https://github.com/ivanClass) 
 * [Daniel García Moreno](https://github.com/11crom11)
 * [David Llop Vila](https://github.com/llopv)
 * [Fernando Viñas Martins](https://github.com/fervinas)
-
-Grupo 05
-
-Máster en Ingeniería Informática - UCM - FDI
- 
-Tecnologías Multimedia e Interacción
-
-2017 - 2018
 
 Documento elaborado de manera colaborativo por todos los miembros del proyecto
 
