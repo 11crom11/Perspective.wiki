@@ -51,15 +51,31 @@ Nuestra aplicación captará vídeo a partir de una webcam o de una cámara de t
 
 ### Perspective en funcionamiento
 
-#### SUBapartado
+#### Acceso a la aplicación
+
+#### Instalación
+
+#### Manual de uso
 
 ### Tecnologías - Librearías de terceros
+
+#### ReactJS
+
+#### Konva
 
 ### Conceptos matemáticos empleados
 
 ### Organización del trabajo
 
 ### Problemas enfrentados
+
+#### Bugs de refresco en algunos servidores
+
+#### Integración de la SideBar
+
+#### Problemas con el sistema de guía al usuario
+
+#### Konva. Integración de Konva en React
 
 ### Trabajo realizado
 
