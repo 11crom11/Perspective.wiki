@@ -11,27 +11,27 @@
 
 |     |         Tabla de contenidos                 |
 | --- | --------------------------------------------|
-| 1.  | Introducción                                |
-| 2.  | Motivación                                  |
+| 1.  | [Introducción](https://github.com/11crom11/Perspective/wiki/Memoria#1-introducci%C3%B3n)                                |
+| 2.  | [Motivación](https://github.com/11crom11/Perspective/wiki/Memoria#2-motivaci%C3%B3n)                                  |
 | 3.  | [Descripción](https://github.com/11crom11/Perspective/wiki/Memoria#3-descripci%C3%B3n)                                 |
-| 4.  | Perpective en funcionamiento                |
-| 4.1 | Acceso a la aplicación                      |
-| 4.2 | Instalación                                 |
-| 4.3 | Manual de uso                               |
-| 5.  |Tecnologías - Librerías de Terceros          |
-| 5.1 | ReactJS                                     |
-| 5.2 | Konva                                       |
-| 6.  | Conceptos Matemáticos empleados             |
-| 7.  | Organización del trabajo                    |
-| 8.  | Problemas enfrentados                       |
-| 8.1 | Bugs de refresco de algunos navegadores     |
-| 8.2 | Integración de la SideBar                   |
-| 8.3 | Problemas con el sistema de guía al usuario |
-| 8.4 | Konva. Integración de Konva en React        |
-| 9.  | Trabajo realizado                           |
-| 10. | Trabajo no realizado                        |
-| 11. | Conocimientos adquiridos. Conclusiones      |
-| 12. | Bibliografía                                |
+| 4.  | [Perpective en funcionamiento](https://github.com/11crom11/Perspective/wiki/Memoria#4-perspective-en-funcionamiento)                |
+| 4.1 | [Acceso a la aplicación](https://github.com/11crom11/Perspective/wiki/Memoria#41-acceso-a-la-aplicaci%C3%B3n)                      |
+| 4.2 | [Instalación](https://github.com/11crom11/Perspective/wiki/Memoria#42-instalaci%C3%B3n)                                 |
+| 4.3 | [Manual de uso](https://github.com/11crom11/Perspective/wiki/Memoria#43-manual-de-uso)                               |
+| 5.  | [Tecnologías - Librerías de Terceros](https://github.com/11crom11/Perspective/wiki/Memoria#5-tecnolog%C3%ADas---librear%C3%ADas-de-terceros)         |
+| 5.1 | [ReactJS](https://github.com/11crom11/Perspective/wiki/Memoria#51-reactjs)                                     |
+| 5.2 | [Konva](https://github.com/11crom11/Perspective/wiki/Memoria#52-konva)                                       |
+| 6.  | [Conceptos Matemáticos empleados](https://github.com/11crom11/Perspective/wiki/Memoria#6-conceptos-matem%C3%A1ticos-empleados)             |
+| 7.  | [Organización del trabajo](https://github.com/11crom11/Perspective/wiki/Memoria#7-organizaci%C3%B3n-del-trabajo)                    |
+| 8.  | [Problemas enfrentados](https://github.com/11crom11/Perspective/wiki/Memoria#8-problemas-enfrentados)                       |
+| 8.1 | [Bugs de refresco de algunos navegadores](https://github.com/11crom11/Perspective/wiki/Memoria#81-bugs-de-refresco-en-algunos-servidores)     |
+| 8.2 | [Integración de la SideBar](https://github.com/11crom11/Perspective/wiki/Memoria#82-integraci%C3%B3n-de-la-sidebar)                   |
+| 8.3 | [Problemas con el sistema de guía al usuario](https://github.com/11crom11/Perspective/wiki/Memoria#83-problemas-con-el-sistema-de-gu%C3%ADa-al-usuario) |
+| 8.4 | [Konva. Integración de Konva en React](https://github.com/11crom11/Perspective/wiki/Memoria#84-konva-integraci%C3%B3n-de-konva-en-react)        |
+| 9.  | [Trabajo realizado](https://github.com/11crom11/Perspective/wiki/Memoria#9-trabajo-realizado)                           |
+| 10. | [Trabajo no realizado](https://github.com/11crom11/Perspective/wiki/Memoria#10-trabajo-no-realizado)                        |
+| 11. | [Conocimientos adquiridos. Conclusiones](https://github.com/11crom11/Perspective/wiki/Memoria#11-conocimientos-adquiridos-conclusiones)      |
+| 12. | [Bibliografía](https://github.com/11crom11/Perspective/wiki/Memoria#12-bibliograf%C3%ADa)                                |
 
 
 ### 1. Introducción
