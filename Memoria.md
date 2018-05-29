@@ -73,7 +73,10 @@ Para conseguirlo, distorsionamos la imagen para que lo que aparece dentro de esa
 
 Para conseguirlo, usamos la librería perspective-transform, cogiendo como puntos de destino los seleccionados por el usuario, y como destino los puntos (0,0), (0,500), (500,0) y (500,500), para transformar esa área en un cuadrado de 500x500 píxeles.
 
-[Transformaciones matematicas](https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/codigo_mat.png)
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/codigo_mat.png" width="700" height="300"/>
+
+La librería nos genera la matriz homomórfica que podemos usar para transformar la imagen obtenida con la webcam con la propiedad transform y la función matrix3d() de CSS3.
+
 
 ### 7. Organización del trabajo
 
