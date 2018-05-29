@@ -9,8 +9,10 @@
 
 {{Índice}}
 
-1. G
-2. F
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 
 ### 1. Introducción
