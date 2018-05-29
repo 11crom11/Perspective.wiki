@@ -1,7 +1,7 @@
 # PERSPECTIVE
 ## Cuestión de perspectiva
 
-src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/Logo.png" width="300" height="300" />
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/Logo.png" width="300" height="300" />
 
 ## Documento Memoria del proyecto
 
