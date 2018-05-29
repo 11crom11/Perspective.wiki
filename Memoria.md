@@ -1,7 +1,7 @@
 # PERSPECTIVE
 ## Cuestión de perspectiva
 
-<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/Logo.png" width="300" height="300" aligment="center" />
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/Logo.png" width="300" height="300"/>
 
 ## Documento Memoria del proyecto
 
@@ -66,6 +66,14 @@ Nuestra aplicación captará vídeo a partir de una webcam o de una cámara de t
 #### 5.2 Konva
 
 ### 6. Conceptos matemáticos empleados
+
+La imagen proveniente de la webcam va a ser tratada para que el área que se encuentra dentro de los cuatro puntos seleccionados se vea de frente.
+
+Para conseguirlo, distorsionamos la imagen para que lo que aparece dentro de esa área se convierta en un cuadrado de 500 por 500 píxeles. Eso no es respetuoso con el aspect ratio original, pero nos permite hacernos a la idea de la forma que tendría esa área si la viéramos de frente.
+
+Para conseguirlo, usamos la librería perspective-transform, cogiendo como puntos de destino los seleccionados por el usuario, y como destino los puntos (0,0), (0,500), (500,0) y (500,500), para transformar esa área en un cuadrado de 500x500 píxeles.
+
+[Transformaciones matematicas](https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/codigo_mat.png)
 
 ### 7. Organización del trabajo
 
