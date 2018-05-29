@@ -7,12 +7,31 @@
 
 <img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/logo_ucm.jpg" width="300" height="300" /> <img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/logo_fdi.jpg" width="300" height="300" />
 
-{{Índice}}
+### 0. Índice
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+|               Tabla de contenidos                 |
+| --- | --------------------------------------------|
+| 1.  | Introducción                                |
+| 2.  | Motivación                                  |
+| 3.  | Descripción                                 |
+| 4.  | Perpective en funcionamiento                |
+| 4.1 | Acceso a la aplicación                      |
+| 4.2 | Instalación                                 |
+| 4.3 | Manual de uso                               |
+| 5.  |Tecnologías - Librerías de Terceros          |
+| 5.1 | ReactJS                                     |
+| 5.2 | Konva                                       |
+| 6.  | Conceptos Matemáticos empleados             |
+| 7.  | Organización del trabajo                    |
+| 8.  | Problemas enfrentados                       |
+| 8.1 | Bugs de refresco de algunos navegadores     |
+| 8.2 | Integración de la SideBar                   |
+| 8.3 | Problemas con el sistema de guía al usuario |
+| 8.4 | Konva. Integración de Konva en React        |
+| 9.  | Trabajo realizado                           |
+| 10. | Trabajo no realizado                        |
+| 11. | Conocimientos adquiridos. Conclusiones      |
+| 12. | Bibliografía                                |
 
 
 ### 1. Introducción
