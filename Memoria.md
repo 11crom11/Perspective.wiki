@@ -271,6 +271,15 @@ Por otro lado, hemos vivido como los primeros objetivos que se proponen nada má
 
 Por último, destacar que el desarrollo de este proyecto ha sido producido por el trabajo colaborativo de cuatro personas. Y como ocurre en mucho proyectos, esta tarea no resulta sencilla, puesto que hay cuadrar horarios, poner puestas en común, etc. De todos modos, como grupo no hemos tenido problemas reseñables, y el trabajo se ha realizado de manera fluida.
 
+Si el tiempo volviese hacia atrás y el proyecto comenzara de nuevo, realizaríamos tareas de forma más conjunta, de tal manera, que si se debe realizar un curso de una tecnología de la cual va a estar apoyado todo el proyecto, realizaríamos todos el curso de manera conjunta y en el mismo periodo de tiempo para evitar así, problemas de incorporaciones.
+
+En cuanto al uso de Git, procuraríamos hacer un uso más intensivo de la sección “Issues”, puesto que aunque han sido utilizadas para el proyecto, se podía haber usado más, pero al tratarse de algo nuevo, se requiere un tiempo de adaptación.
+
+En cuanto a la organización de los miembros del grupo, no hemos tenido en los meses de duración del proyecto problemas de conflicto, por lo que esta organización se mantendría.
+
+En cuanto a la definición de tareas, tendríamos más en cuenta en tiempo disponible para definir estas tareas y no proponer otras que no dé tiempo a realizar.
+
+
 ### 12. Bibliografía
 
 * https://konvajs.github.io/
