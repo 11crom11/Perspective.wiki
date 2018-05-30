@@ -74,7 +74,7 @@ A continuación podemos observar cómo transformamos la perspectiva de una fotog
 
 <img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/3_result_final.png" width="450" height="350" /> 
 
-Nuestra aplicación captará vídeo a partir de una webcam o de una cámara de teléfono móvil y mostrará las imágenes en la interfaz web. El usuario podrá seleccionar cuatro puntos de esa imágen y el programa reajustará la perspectiva de la imágen para que esta se visualice desde esa perspectiva. Otras funcionalidades paralelas es la de poder invertir una imagen o poder realizar un efecto “espejo” de la misma.
+Nuestra aplicación captará vídeo a partir de una webcam o de una cámara de teléfono móvil y mostrará las imágenes en la interfaz web. El usuario podrá seleccionar cuatro puntos de esa imágen y el programa reajustará la perspectiva de la imágen para que esta se visualice desde esa perspectiva. Otras funcionalidades paralelas es la de poder invertir una imagen o poder realizar rotaciones o un efecto “espejo” de la misma.
 
 ### 4. Perspective en funcionamiento
 
@@ -84,7 +84,7 @@ En el presente apartado se explica cómo podemos bajarnos el proyecto Perspectiv
 
 Como requisito para la entrega del proyecto, se ha procedido a la instalación de la aplicación en un servidor remoto, con el fin de facilitar la evaluación del proyecto. El servicio que hemos elegido para este fin es: Google Cloud Platform, y si se accede a la siguiente dirección se puede empezar a utilizar la aplicación directamente sin tener que realizar la instalación: https://35.205.129.247
 
-Recalcar la importancia de utilizar la url anteriormente con https (con s), si no el enlace no funciona. Nada más introducir la URL, aparecerá un mensaje del navegador indican que el sitio no es seguro (esto se debe a que no utilizamos ningún certificado de confianza https). Se deberá dar a continuar (dependiendo del navegador saldrá un mensaje u otro, usar Google Chrome para un correcto funcionamiento de la aplicación web).
+Recalcar la importancia de utilizar la url anteriormente con https (con s), si no la API WebRTC funciona por requerimientos de seguridad de los navegadores. Nada más introducir la URL, aparecerá un mensaje del navegador indican que el sitio no es seguro (esto se debe a que no utilizamos ningún certificado de confianza https). Se deberá dar a continuar (dependiendo del navegador saldrá un mensaje u otro, usar Google Chrome para un correcto funcionamiento de la aplicación web).
 
 * Perspective: 
 
