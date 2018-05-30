@@ -82,11 +82,32 @@ En el presente apartado se explica cómo podemos bajarnos el proyecto Perspectiv
 
 #### 4.1 Acceso a la aplicación
 
-¡¡¡Pendiente de documentar!!!
+Como requisito para la entrega del proyecto, se ha procedido a la instalación de la aplicación en un servidor remoto, con el fin de facilitar la evaluación del proyecto. El servicio que hemos elegido para este fin es: Google Cloud Platform, y si se accede a la siguiente dirección se puede empezar a utilizar la aplicación directamente sin tener que realizar la instalación: https://35.205.129.247
+
+Recalcar la importancia de utilizar la url anteriormente con https (con s), si no el enlace no funciona. Nada más introducir la URL, aparecerá un mensaje del navegador indican que el sitio no es seguro (esto se debe a que no utilizamos ningún certificado de confianza https). Se deberá dar a continuar (dependiendo del navegador saldrá un mensaje u otro, usar Google Chrome para un correcto funcionamiento de la aplicación web).
+
+* Perspective: 
+
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/url1.png"  />
+
+Continuar (depende del navegador sale un aviso de una forma u otra), y aparecerá lo siguiente:
+
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/url2.png"  />
+
+Para poder utilizar la aplicación, es necesario dar permiso para activar la webcam (para que funcione la webcam, acceder a la aplicación web desde Google Chrome).
+
+<img src="https://github.com/11crom11/Perspective/blob/master/Memoria/Im%C3%A1genes/url3.png"  />
 
 #### 4.2 Instalación
 
-¡¡¡Pendiente de documentar!!!
+El proceso por el cual se realiza y se arranca la instalación del proyecto “Perspective” es muy simple y sencillo, solamente hay que realizar los siguientes pasos:
+
+1. Clonar el repositorio del proyecto en alguna directorio: https://github.com/11crom11/Perspective.git (Para que funcione el proyecto es necesario instalar NodeJS: https://nodejs.org/es/). 
+2. Entrar a la carpeta Perspective/Perspective
+3. Ejecutar comando npm install para instalar las dependencias del React
+4. Ejecutar comando npm start para iniciar la aplicación Perspective
+5. Una vez realizados los pasos anteriores, ya podemos acceder al navegador y empezar a utilizar la aplicación Perspective
+localhost:3000 o Hostname:3000 
 
 #### 4.3 Manual de uso
 
