@@ -52,6 +52,7 @@ Este proyecto plantea como iniciativa el desarrollo de una aplicación multimedi
 El proyecto otorgará la posibilidad a los usuarios de interactuar con la perspectiva de un vídeo, buscando tanto aprender como dejar reflejado aquello se puede conseguir al hacer un empleo combinado de una serie de diversos conocimientos matemáticos  y tecnológicos.
 
 Las principales utilidades que hemos encontrado entre otras son:
+
 * Corrección de perspectiva de vídeo en las conferencias.
 * Corrección de perspectiva en escaneo de documentos (tickets).
 * Visualización de un objeto con la perspectiva correcta: por ejemplo, de una Pizarra girada, ponerla de frente.
@@ -59,21 +60,21 @@ Las principales utilidades que hemos encontrado entre otras son:
 * Medición de distancias en imágenes tomadas por cámaras de tráfico.
 * Contabilización de vehículos en un determinado tramo de carretera.
 
-Los resultados que se pueden conseguir son muy potentes. Además, tenemos la intención de conseguir más y nuevos resultados de manera incremental con el objetivo de investigar y seguir probando en combinación otras herramientas.
+Los resultados que se pueden conseguir son muy potentes y diversos. Además, tenemos la intención de conseguir más y nuevos resultados de manera incremental con el objetivo de investigar y seguir probando en combinación otras herramientas.
 
 ### 3. Descripción
 El elemento de perspectiva es utilizado para hacer referencia a la dimensión de los objetos en una imagen y a la relación espacial que existe entre ellos respecto a un punto de vista. Jugando con la perspectiva se consiguen efectos sorprendentes aplicando distintas transformaciones. 
 
-La transformación o distorsión de la perspectiva de una imagen es  la transformación propiamente dicha de un objeto y el área que lo rodea. Esto provoca que el aspecto del conjunto sea distinto respecto a cómo se vería presentado una longitud focal normal [6]. Por lo tanto, juega un papel muy importante el ángulo de visión. Con este proyecto se quiere jugar con el ángulo de visión simulando que una fotografía ha sido, por ejemplo, tomada desde otro punto de vista, como se visualiza en el siguiente ejemplo.
+La transformación o distorsión de la perspectiva de una imagen es  la transformación propiamente dicha de un objeto y el área que lo rodea. Esto provoca que el aspecto del conjunto sea distinto respecto a cómo se vería presentado una longitud focal normal. Por lo tanto, juega un papel muy importante el ángulo de visión. Con este proyecto se quiere jugar con el ángulo de visión simulando que una fotografía ha sido, por ejemplo, tomada desde otro punto de vista, como se visualiza en el siguiente ejemplo.
 
-A continuación podemos observar cómo transformamos la perspectiva de una fotografía de la facultad para poder ver las letras de frente. De la misma manera vemos como otras zonas de la foto quedan deformadas, como es el caso de las ventanas.
+A continuación podemos observar cómo transformamos la perspectiva de una fotografía de la facultad para poder ver las letras de frente. De la misma manera, vemos como otras zonas de la foto quedan deformadas, como es el caso de las ventanas.
 
 <img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/1_imagen_original.jpg" width="450" height="350" /> 
 <img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/2_seleccion_area.jpg" width="450" height="350" /> 
 
 <img src="https://github.com/11crom11/Perspective/blob/master/HITO%201_Documento%20de%20concepto/Im%C3%A1genes/3_result_final.png" width="450" height="350" /> 
 
-Nuestra aplicación captará vídeo a partir de una webcam o de una cámara de teléfono móvil y mostrará las imágenes en la interfaz. El usuario podrá seleccionar cuatro puntos de esa imágen y el programa reajustará la perspectiva de la imágen para que esta se visualice desde esa perspectiva. Otras funcionalidades paralelas es la de poder invertir una imagen o poder realizar un efecto “espejo” de la misma.
+Nuestra aplicación captará vídeo a partir de una webcam o de una cámara de teléfono móvil y mostrará las imágenes en la interfaz web. El usuario podrá seleccionar cuatro puntos de esa imágen y el programa reajustará la perspectiva de la imágen para que esta se visualice desde esa perspectiva. Otras funcionalidades paralelas es la de poder invertir una imagen o poder realizar un efecto “espejo” de la misma.
 
 ### 4. Perspective en funcionamiento
 
@@ -137,13 +138,15 @@ En el siguiente apartado se nombrarán y profundizarán las diferentes tecnolog�
 
 ReactJS es una librería Javascript desarrollada por Facebook, especialmente enfocada al desarrollo de entornos interactivos para navegador.
 
-La premisa principal de ReactJS, más allá de la mejor estructuración del código y las posibilidades de intercomunicación entre elementos, reside en la problemática que suscita la ineficiencia de las modificaciones sobre el DOM. En la ejecución de código Javascript mundano, si se hace algún tipo de modificación minúscula en el DOM, obligatoriamente se tiene que actualizar por completo, suponiendo un coste perceptible a nivel computacional y de experiencia de usuario. Para poder evitar este efecto negativo de Javascript, ReactJS propone incorporar un DOM virtual compuesto de JSX. Los JSX son una especie de variables similares a etiquetas HTML, pero cuya sintaxis está plagada de aspectos Javascript siendo objetos de este último lenguaje. El DOM virtual a nivel estructural viene a ser similar al real, pero es más ligero, y si es modificado también se recompone entero, pero el efecto sobre el DOM real es diferente y su coste a nivel computacional es menor. En contraste con respecto al DOM virtual, del DOM real sólo es modificado el elemento HTML al elemento JSX que se ha modificado en el DOM virtual, manteniéndose los elementos HTML restantes sin refrescarse.
+La premisa principal de ReactJS, más allá de la mejor estructuración del código y las posibilidades de intercomunicación entre elementos, reside en la problemática que suscita la ineficiencia de las modificaciones sobre el DOM. En la ejecución de código Javascript nativo, si se hace algún tipo de modificación minúscula en el DOM, obligatoriamente se tiene que actualizar por completo, suponiendo un coste perceptible a nivel computacional y de experiencia de usuario. 
+
+Para poder evitar este efecto negativo de Javascript, ReactJS propone incorporar un DOM virtual compuesto de JSX. Los JSX son una especie de variables similares a etiquetas HTML, pero cuya sintaxis está plagada de aspectos Javascript siendo objetos de este último lenguaje. El DOM virtual a nivel estructural viene a ser similar al real, pero es más ligero, y si es modificado también se recompone entero, pero el efecto sobre el DOM real es diferente y su coste a nivel computacional es menor. En contraste con respecto al DOM virtual, del DOM real sólo es modificado el elemento HTML al elemento JSX que se ha modificado en el DOM virtual, manteniéndose los elementos HTML restantes sin refrescarse.
 
 Otra funcionalidad de interés de ReactJS es que se pueden estructurar los proyectos por componentes, que son básicamente clases Javascript que permiten generar JSX con el formato \<NombreClase/\> o \<NombreClase\>\</NombreClase\>. Todos deben poseer un método render, que será el llamado para generar su JSX, y pueden contener otros componentes dentro de sí encadenando sus generaciones. Además, permite centralizar en un único punto del documento HTML, sobre el que se hace el renderizado final, el ámbito de la WebApp a desarrollar, por lo que permite una mayor limpieza y legibilidad del código.
 
 Además, los componentes tienen otra característica interesante. Los componentes permiten establecer un sistema de intercomunicación jerárquico, distintivo en ReactJS. En concreto, dicho sistema de intercomunicación se fundamenta en el uso de las propiedades y de los estados asociadas a los componentes React. Las propiedades son valores constantes que son preconfigurados de una forma parecida a como se configuran los atributos HTML, pero se pueden definir libremente. Puede servir para pasar valores constantes desde la clase padre a la hija, o incluso métodos que alteren o recojan el valor de las variables de estado de la clase padre. Por ello, son interesantes como modo de intercomunicación entre componentes descendente. Por otro lado, los estados son variables modificables asociadas a la componente que pueden ser alterados tanto por la clase propietaria de forma directa como por las clases hijas de forma indirecta mediante funciones de la clase padre configuradas propiedades mediante.
 
-Otro aspecto a tener en cuenta es que, a causa de la nutrida comunidad que rodea a la tecnología, ReactJS está repleta de recursos para poder facilitar la programación visual de las páginas haciendo uso de librerías y paquetes que habilitan al usuario a disponer de una amplia cantidad de clases React predefinidas para múltiples propósitos: implementaciones de Konva, integraciones de bootstrap o material design, guías tutoriales sencillas… lo que permite un desarrollo ágil y sencillo de páginas web.
+Otro aspecto a tener en cuenta es que, a causa de la nutrida comunidad que rodea a la tecnología, ReactJS está repleta de recursos para poder facilitar la programación visual de las páginas haciendo uso de librerías y paquetes que habilitan al usuario a disponer de una amplia cantidad de clases React predefinidas para múltiples propósitos: implementaciones de Konva, integraciones de Bootstrap o Material Design, guías tutoriales sencillas… lo que permite un desarrollo ágil y sencillo de páginas web.
 
 
 #### 5.2 Konva
@@ -238,25 +241,27 @@ Una vez finalizado el desarrollo de la gestión de los puntos selectores se lleg
 
 Del plan trazado originalmente, hemos conseguido alcanzar una serie de objetivos de los que nos hemos propuesto, detallados a continuación:
 
-* Hemos desarrollado una página web como front-end de nuestra aplicación de estilo minimalista: un aspecto clave de las aplicaciones modernas es que, en primer lugar, tengan un diseño elegante, y en segundo lugar,  no tengan la apariencia un farragoso panel de control de un avión. Es decir, que sea bello estéticamente y a la vez aúne aspectos que lo hagan usable. Nuestra web tiene el menor número de elementos posibles para hacer la interacción del usuario lo más sencilla posible, sólo moviendo los cuatro puntos en el panel central. El menú superior además es compacto, y no molesta en la interacción principal del usuario con la aplicación.
+* Hemos desarrollado una página web como _front-end_ de nuestra aplicación _de estilo minimalista_: un aspecto clave de las aplicaciones modernas es que, en primer lugar, tengan un diseño elegante, y en segundo lugar,  no tengan la apariencia un farragoso panel de control de un avión. Es decir, que sea bello estéticamente y a la vez aúne aspectos que lo hagan usable. Nuestra web tiene el menor número de elementos posibles para hacer la interacción del usuario lo más sencilla posible, sólo moviendo los cuatro puntos en el panel central. El menú superior además es compacto, y no molesta en la interacción principal del usuario con la aplicación.
 
-* Hemos conseguido recoger el vídeo de la webcam para su posterior transformación: un aspecto principal para nuestro proyecto en aras de poder transformar dicha fuente de vídeo. Este aspectos básicamente se ha realizado mediante las funcionalidades que nos ofrecen los navegadores modernos en cuanto a captación de la cámara como fuente de vídeo.
-Hemos conseguido transformar la perspectiva de una imagen, y lo que es más importante, hemos conseguido transformar la perspectiva de un vídeo de forma dinámica: es el aspecto nuclear de nuestro sistema. Mediante operaciones matriciales y las transformaciones con matrices 3D de CSS hemos podido conseguir la transformación de la perspectiva del vídeo que queríamos.
+* Hemos conseguido _recoger el vídeo de la webcam_ para su posterior transformación: un aspecto principal para nuestro proyecto en aras de poder transformar dicha fuente de vídeo. Este aspectos básicamente se ha realizado mediante las funcionalidades que nos ofrecen los navegadores modernos en cuanto a captación de la cámara como fuente de vídeo.
 
-* Hemos conseguido implementar un tutorial de uso: nuestro sistema es capaz de guiar al usuario por la aplicación para que sepa cómo usarla en una serie de sencillos pasos. Ha sido implementada mediante Joyride, y si bien no permite interactuar con el entorno durante el tutorial, nos sigue siendo útil para mostrar al usuario la aplicación.
-Hemos finalizado las diversas secciones de la página web: que dan información periférica del proyecto mediante un selector de diversas páginas, como documentación, contactos del grupo desarrollador, acceso al repositorio Git, etc
+* Hemos conseguido _transformar la perspectiva de una imagen_, y lo que es más importante, hemos conseguido _transformar la perspectiva de un vídeo de forma dinámica_: es el aspecto nuclear de nuestro sistema. Mediante operaciones matriciales y las transformaciones con matrices 3D de CSS hemos podido conseguir la transformación de la perspectiva del vídeo que queríamos.
+
+* Hemos conseguido _implementar un tutorial de uso_: nuestro sistema es capaz de guiar al usuario por la aplicación para que sepa cómo usarla en una serie de sencillos pasos. Ha sido implementada mediante Joyride, y si bien no permite interactuar con el entorno durante el tutorial, nos sigue siendo útil para mostrar al usuario la aplicación.
+
+* Hemos _finalizado las diversas secciones de la página web_: que dan información periférica del proyecto mediante un selector de diversas páginas, como documentación, contactos del grupo desarrollador, acceso al repositorio Git, etc.
 
 ### 10. Trabajo no realizado
 
 Por contra, hay otros aspectos que no hemos podido realizar. Fueron elementos planteados en el alcance inicial del proyecto como objetivos lejanos y opcionales, por lo que en el fondo no suponen problemas. En principio:
 
-* No hemos realizado el análisis del vídeo para la detección de puntos de color un específico evitando el uso de puntos selectores sobre la interfaz: se pensó en primera instancia que sería interesante que el usuario no tuviera que seleccionar cuatro puntos en la propia imagen mediante el ratón, si no que pudiera establecer en el espacio real sobre el que quiere realizar la corrección de la perspectiva cuatro puntos con cuatro objetos reales de un color específico (por ejemplo, rojo) y que Perspective por sí misma, mediante el análisis de la fuente de vídeo capturada, pudiera detectar los cuatro puntos en el espacio real y además hemos pretendido que se realizara de forma automática la transformación del modo en que nosotros lo hemos hecho hasta el momento, pero por falta de tiempo no pudo desarrollarse.
+* No hemos realizado el _análisis del vídeo para la detección de puntos de color un específico evitando el uso de puntos selectores sobre la interfaz_: se pensó en primera instancia que sería interesante que el usuario no tuviera que seleccionar cuatro puntos en la propia imagen mediante el ratón, si no que pudiera establecer en el espacio real sobre el que quiere realizar la corrección de la perspectiva cuatro puntos con cuatro objetos reales de un color específico (por ejemplo, rojo) y que Perspective por sí misma, mediante el análisis de la fuente de vídeo capturada, pudiera detectar los cuatro puntos en el espacio real y además hemos pretendido que se realizara de forma automática la transformación del modo en que nosotros lo hemos hecho hasta el momento, pero por falta de tiempo no pudo desarrollarse.
 
-* No hemos realizado la transformación de la perspectiva de la imagen mediante captura de movimientos con un giroscopio o algún artefacto similar: se pensó a su vez conseguir que el usuario pudiese conectar su teléfono móvil o un mando de la Wii al ordenador y que de alguna manera pudiese girar la perspectiva que había seleccionado mediante el movimiento capturado a través del dispositivo escogido, pero de nuevo, por falta de tiempo no pudo ni plantearse.
+* No hemos realizado la _transformación de la perspectiva de la imagen mediante captura de movimientos_ con un giroscopio o algún artefacto similar: se pensó a su vez conseguir que el usuario pudiese conectar su teléfono móvil o un mando de la Wii al ordenador y que de alguna manera pudiese girar la perspectiva que había seleccionado mediante el movimiento capturado a través del dispositivo escogido, pero de nuevo, por falta de tiempo no pudo ni plantearse.
 
 ### 11. Conocimientos adquiridos. Conclusiones
 
-Habiendo llegado al final del curso, y por lo tanto, a la finalización de un proyecto que ha durado 3 meses podemos sacar en conjunto una serie de conclusiones.
+Habiendo llegado al final del curso, y por lo tanto, a la finalización de un proyecto que ha durado tres meses podemos sacar en conjunto una serie de conclusiones.
 
 En primer lugar, hemos aprendido una nueva forma de crear aplicaciones web a partir de React. Su inicialización no fue sencilla, puesto que requiere de un tiempo de adaptación. Para ello, se ha utilizado cursos encontrados en la web para aprender las nociones básicas de React.
 
@@ -265,7 +270,6 @@ En segundo lugar, hemos utilizado la herramienta GitHub de manera más profunda 
 Por otro lado, hemos vivido como los primeros objetivos que se proponen nada más comenzar el proyecto no siempre es posible cumplirlos, ya sea por falta de tiempo o por falta de formación. Este aspecto está relacionado con la necesidad de tener una buena organización temporal de las tareas a realizar.
 
 Por último, destacar que el desarrollo de este proyecto ha sido producido por el trabajo colaborativo de cuatro personas. Y como ocurre en mucho proyectos, esta tarea no resulta sencilla, puesto que hay cuadrar horarios, poner puestas en común, etc. De todos modos, como grupo no hemos tenido problemas reseñables, y el trabajo se ha realizado de manera fluida.
-
 
 ### 12. Bibliografía
 
