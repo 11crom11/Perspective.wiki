@@ -281,7 +281,7 @@ Por último, destacar que el desarrollo de este proyecto ha sido producido por e
 * Curso de React  
  https://www.codecademy.com/
 * Perspectiva para cámaras de tráfico
- https://www.researchgate.net/figure/Figura-2-Ajuste-de-transformacion-de-perspectiva-y-obtencion-de-coordenadas-* cartesianas-s_fig1_305755376
+ https://www.researchgate.net/figure/Figura-2-Ajuste-de-transformacion-de-perspectiva-y-obtencion-de-coordenadas-cartesianas-s_fig1_305755376
 * Perspectiva para densidad de tráfico de cruce
 http://utc.ices.cmu.edu/utc/tier-one-reports/Taylor_TSETFinalReport.pdf
 * “Perspective Transformation.” [Online]. Available: 
